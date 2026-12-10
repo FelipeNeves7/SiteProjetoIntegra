@@ -1,0 +1,638 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+/* ------- RESET CSS ------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ------- BLACK MODE ------- */
+:root {
+    --footer: #0B0B0B;
+    --roxo: #A020F0;
+    --fundo: #000000;
+    --texto: #FFFFFF;
+
+    --imagem-fundo: url("./Img/FundoLoopBlack.png");
+}
+
+/* ------- LIGHT MODE ------- */
+body.light-mode {
+    --fundo: #F8F3FD;
+    --texto: #000000;
+
+    --imagem-fundo: url("./Img/FundoLoopWhite.png");
+}
+
+.container-grid {
+    width: 78%;
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    overflow-x: hidden;
+
+    font-family: "Poppins", sans-serif;
+
+    background-color: var(--fundo);
+    background-image: var(--imagem-fundo);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center top;
+
+    color: var(--texto);
+
+    transition: background-color 0.4s ease,
+        color 0.4s ease;
+}
+
+/* ------- MENU ------- */
+header {
+    height: 170px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    width: 240px;
+    flex-shrink: 0;
+}
+
+.menu {
+    max-width: 900px;
+    width: 60%;
+
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.menu a {
+    font-size: 25px;
+    font-weight: 500;
+    color: var(--texto);
+
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+
+    transition: 0.3s ease;
+}
+
+.menu a:hover {
+    color: var(--roxo);
+}
+
+.btn-fundos {
+    width: 120px;
+    height: 55px;
+    padding: 5px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: #262626;
+    border-radius: 50px;
+
+    flex-shrink: 0;
+}
+
+.btn-fundos button {
+    width: 45px;
+    height: 45px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: transparent;
+    border: none;
+    border-radius: 50%;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.btn-fundos button img {
+    width: 26px;
+    height: 26px;
+    object-fit: contain;
+}
+
+.btn-fundos button.ativo {
+    background-color: var(--roxo);
+    box-shadow: 0 0 15px var(--roxo);
+}
+
+.btn-fundos button:focus-visible {
+    outline: 2px solid #FFFFFF;
+}
+
+/* ------- PÁGINA DO PROJETO PROMOMAX ------- */
+.projeto-case {
+    --vermelho-case: #E60012;
+
+    width: 100%;
+    padding: 80px 0 100px;
+}
+
+.projeto-conteudo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.projeto-voltar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 12px 25px;
+    margin-bottom: 55px;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+
+    color: var(--vermelho-case);
+    background-color: transparent;
+
+    border: 2px solid var(--vermelho-case);
+    border-radius: 8px;
+
+    text-decoration: none;
+    cursor: pointer;
+
+    transition: background-color 0.3s ease,
+        color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.projeto-voltar:hover {
+    background-color: var(--vermelho-case);
+    color: #FFFFFF;
+
+    box-shadow: 0 0 20px var(--vermelho-case);
+
+    text-decoration: none;
+}
+
+.projeto-case .titulo-secao {
+    width: 250px;
+    max-width: 100%;
+    height: 55px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 30px;
+
+    border: 2px dashed rgba(230, 0, 18, 0.4);
+    border-radius: 8px;
+}
+
+.projeto-case .titulo-secao span {
+    font-family: "Poppins", sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+
+    color: var(--vermelho-case);
+    text-transform: uppercase;
+}
+
+.projeto-grid {
+    width: 100%;
+
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1fr);
+
+    align-items: stretch;
+
+    gap: 80px;
+}
+
+.projeto-apresentacao {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    min-width: 0;
+}
+
+.projeto-apresentacao h1 {
+    margin: 0;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 38px;
+    font-weight: 500;
+    line-height: 1.2;
+
+    color: var(--texto);
+}
+
+.projeto-servico {
+    margin: 5px 0 0;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 26px;
+    font-weight: 300;
+
+    color: var(--texto);
+}
+
+.projeto-case .projeto-linha {
+    display: none;
+}
+
+
+.projeto-imagem {
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    margin-top: 52px;
+
+    box-sizing: border-box;
+
+    border: 2px solid var(--vermelho-case);
+    border-radius: 6px;
+}
+
+.projeto-informacoes {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+
+    min-width: 0;
+}
+
+.projeto-informacoes h2 {
+    margin: 0;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 1.3;
+
+    color: var(--texto);
+}
+
+.projeto-sobre {
+    width: 100%;
+}
+
+.projeto-sobre p {
+    margin: 10px 0 0;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 1.6;
+
+    color: var(--texto);
+}
+
+.projeto-resultados {
+    width: 100%;
+
+    margin-top: 65px;
+    margin-bottom: 40px;
+}
+
+.projeto-indicadores {
+    width: 100%;
+
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    align-items: center;
+
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.projeto-indicador {
+    display: flex;
+    align-items: center;
+
+    min-width: 0;
+
+    gap: 10px;
+}
+
+.projeto-icone {
+    width: clamp(35px, 3.5vw, 65px);
+    height: clamp(35px, 3.5vw, 65px);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    box-sizing: border-box;
+
+    border: 1.5px solid var(--texto);
+    border-radius: 50%;
+}
+
+.projeto-icone svg {
+    display: block;
+
+    width: 60%;
+    height: 60%;
+
+    color: var(--vermelho-case);
+}
+
+.projeto-dados {
+    min-width: 0;
+}
+
+.projeto-numero {
+    font-family: "Poppins", sans-serif;
+    font-size: clamp(28px, 2.8vw, 50px);
+    font-weight: 500;
+    line-height: 1;
+
+    color: var(--texto);
+
+    white-space: nowrap;
+}
+
+.projeto-numero span {
+    font-size: 0.65em;
+    font-weight: 500;
+}
+
+.projeto-dados p {
+    margin: 6px 0 0;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 10px;
+    font-weight: 400;
+    line-height: 1.3;
+
+    color: var(--texto);
+
+    text-transform: uppercase;
+}
+
+.projeto-especialista {
+    width: 100%;
+    min-height: 65px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+    align-self: stretch;
+
+    gap: 10px;
+
+    margin-top: auto;
+    padding: 15px 20px;
+
+    box-sizing: border-box;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 22px;
+    font-weight: 400;
+
+    background-color: var(--vermelho-case);
+    color: #FFFFFF;
+
+    border: 2px solid var(--vermelho-case);
+    border-radius: 8px;
+
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+
+    transition: transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.projeto-especialista svg {
+    width: 25px;
+    height: 25px;
+
+    flex-shrink: 0;
+
+    transition: transform 0.3s ease;
+}
+
+.projeto-especialista:hover {
+    transform: scale(1.03);
+
+    box-shadow: 0 0 20px var(--vermelho-case);
+
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+.projeto-especialista:hover svg {
+    transform: translateX(6px);
+}
+
+.projeto-voltar:focus-visible,
+.projeto-especialista:focus-visible {
+    outline: 2px solid var(--vermelho-case);
+    outline-offset: 5px;
+}
+
+/* ------- FOOTER ------- */
+.footer-loop {
+    width: 100%;
+
+    margin-top: 100px;
+    padding: 60px 0 25px;
+
+    background-color: #0B0B0B;
+
+    color: var(--texto);
+
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+}
+
+.roda-pe {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+
+    gap: 80px;
+}
+
+.logo-footer {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    flex-shrink: 0;
+}
+
+.footer-loop .logo-footer img {
+    width: 280px;
+    height: auto;
+
+    display: block;
+
+    filter: brightness(0) invert(1);
+}
+
+.slogan-footer {
+    margin: 10px 0 0;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    text-transform: uppercase;
+
+    color: var(--texto);
+}
+
+/* ------- LOGO MODO CLARO ------- */
+body.light-mode .footer-loop .logo-footer img {
+    filter: brightness(0);
+}
+
+.titulo-footer {
+    margin: 0 0 15px;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+
+    text-transform: uppercase;
+
+    color: var(--roxo);
+}
+
+.navegacao-footer ul {
+    margin: 0;
+    padding-left: 18px;
+
+    list-style-type: disc;
+}
+
+.navegacao-footer ul li {
+    margin-bottom: 8px;
+
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.navegacao-footer ul li::marker {
+    color: var(--roxo);
+}
+
+.navegacao-footer a {
+    color: var(--texto);
+    text-decoration: none;
+}
+
+.contato-footer {
+    display: flex;
+    flex-direction: column;
+}
+
+.item-contato {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.item-contato svg {
+    width: 25px;
+    height: 25px;
+
+    color: var(--roxo);
+
+    flex-shrink: 0;
+}
+
+.item-contato p {
+    margin: 0;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+
+    color: var(--texto);
+}
+
+.social-footer {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+
+    gap: 25px;
+    margin-top: 5px;
+}
+
+.rede-social {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: var(--texto);
+
+    cursor: pointer;
+
+    transition: color 0.3s ease;
+}
+
+.social-footer svg {
+    width: 30px;
+    height: 30px;
+
+    display: block;
+
+    transition: transform 0.6s ease;
+}
+
+.rede-social:hover {
+    color: var(--roxo);
+}
+
+.rede-social:hover svg {
+    transform: scale(1.2);
+}
+
+.footer-loop .copy {
+    margin: 140px 0 0;
+
+    padding: 0 20px;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+
+    color: var(--texto);
+    opacity: 80%;
+    text-align: center;
+}
+
+/* ------- MODO CLARO ------- */
+body.light-mode .footer-loop {
+    background-color: #F9F6FC;
+}
+
+/* ------- LOGO PRETA NO MODO CLARO ------- */
+body.light-mode .footer-loop .logo-footer img {
+    filter: brightness(0);
+}
