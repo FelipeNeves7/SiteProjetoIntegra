@@ -1,0 +1,1036 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Agência Loop</title>
+        <link rel="shortcut icon" href="./Svg/Favicon.svg" type="image/x-icon">
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
+    </head>
+</head>
+
+<body>
+
+    <!-- ------- MENU ------- -->
+    <header class="container-grid">
+        <img id="logo" class="logo" src="./Svg/LogoWhite.svg" alt="Logo Agência Loop">
+
+        <nav class="menu">
+            <a href="#quem-somos">Sobre</a>
+            <a href="#servicos">Soluções</a>
+            <a href="#parceiros">Parceiros</a>
+            <a href="#feedback">Feedback</a>
+            <a href="#contato">Contato</a>
+        </nav>
+
+        <div class="btn-fundos">
+            <button type="button" id="btn-lua" class="ativo" aria-label="Modo escuro" aria-pressed="true">
+                <img src="./Svg/Lua.svg" alt="Lua">
+            </button>
+
+            <button type="button" id="btn-sol" aria-label="Modo claro" aria-pressed="false">
+                <img src="./Svg/Sol.svg" alt="Sol">
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="inicio container-grid">
+
+            <div class="inicio-texto">
+                <h1>
+                    Sua marca merece
+                    uma campanha
+                    <span>feita pela Loop</span>
+                </h1>
+                <p>
+                    Unimos <span>estratégia, soluções digitais e campanhas
+                        promocionais</span> para aproximar marcas de pessoas
+                    e transformar ideias <br> em experiências.
+                </p>
+                <div class="inicio-botoes">
+                    <a href="#" class="btn-conhecer">
+                        Conheça-nos
+                    </a>
+
+                    <a href="#" class="btn-especialista">
+                        Fale com especialista
+                    </a>
+                </div>
+            </div>
+
+            <div class="mulher">
+                <img src="./Img/MulherTeste.png" alt="Mulher utilizando notebook">
+            </div>
+
+        </section>
+    </main>
+
+    <!-- ------- CHATBOT ------- -->
+    <section class="chatbot" aria-label="Assistente virtual">
+        <div class="purple-balao" id="purple-balao">
+            <button class="balao-fechar" id="fechar-balao" type="button" aria-label="Fechar aviso">
+                <img src="./Svg/Fechar.svg" alt="">
+            </button>
+
+            <h3>Olá! Como podemos te ajudar?</h3>
+            <p>A Purple pode te orientar pelos serviços da Loop.</p>
+        </div>
+
+        <!-- Botão para abrir -->
+        <button class="chatbot-botao" id="abrir-chatbot" type="button" aria-label="Abrir chatbot" aria-expanded="false">
+            <img src="./Img/PurplePerfil.png" alt="Purple">
+        </button>
+
+        <!-- Janela do chatbot -->
+        <div class="chatbot-janela" id="chatbot-janela">
+            <div class="chatbot-topo">
+                <img class="purple-topo" src="./Img/Purple.png" alt="Purple">
+
+                <div class="chatbot-titulo">
+                    <h2>Fale com a <span>Purple</span></h2>
+                    <p>Assistente virtual da Loop</p>
+                </div>
+
+                <button id="fechar-chatbot" class="chatbot-fechar" type="button" aria-label="Fechar chatbot">
+                    <img src="./Svg/Fechar.svg" alt="Fechar">
+                </button>
+            </div>
+
+            <!-- Área da conversa -->
+            <div class="chatbot-conversa" id="chatbot-conversa" aria-live="polite">
+            </div>
+        </div>
+    </section>
+
+    <!-- ------- QUEM SOMOS ------- -->
+    <section class="quem-somos" id="quem-somos">
+        <div class="quem-somos-conteudo container-grid">
+            <div class="titulo-secao">
+                <span>Quem Somos</span>
+            </div>
+
+            <h2>
+                Conexões fortes,<br>
+                <span>grandes resultados</span>
+            </h2>
+
+            <p class="quem-somos-descricao">
+                A Agência Loop une
+                <strong>tecnologia, criatividade </strong> e <strong> estratégia</strong>
+                para impulsionar marcas. Com soluções em
+                <strong>marketing digital, plataformas </strong> e <strong> campanhas promocionais,</strong>
+                criamos experiências que
+                <strong>aproximam pessoas, geram conexões </strong> e <strong> impulsionam o crescimento.</strong>
+            </p>
+
+            <!-- ------- RESULTADOS ------- -->
+            <div class="resultados">
+
+                <!-- PRIMEIRO RESULTADO -->
+                <div class="resultado-item">
+                    <div class="resultado-icone">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" aria-hidden="true">
+                            <path
+                                d="M2.5 8a5.5 5.5 0 0 1 8.25-4.764.5.5 0 0 0 .5-.866A6.5 6.5 0 1 0 14.5 8a.5.5 0 0 0-1 0 5.5 5.5 0 1 1-11 0" />
+
+                            <path
+                                d="M15.354 3.354a.5.5 0 0 0-.708-.708L8 9.293 5.354 6.646a.5.5 0 1 0-.708.708l3 3a.5.5 0 0 0 .708 0z" />
+                        </svg>
+                    </div>
+
+                    <div class="resultado-info">
+                        <div class="resultado-numero">
+                            12<span>+</span>
+                        </div>
+                        <p>Anos em mentoria</p>
+                    </div>
+                </div>
+
+                <!-- SEGUNDO RESULTADO -->
+                <div class="resultado-item">
+                    <div class="resultado-icone">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" aria-hidden="true">
+                            <path
+                                d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1m3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1z" />
+                        </svg>
+                    </div>
+
+                    <div class="resultado-info">
+                        <div class="resultado-numero">
+                            50<span>+</span>
+                        </div>
+                        <p>Websites construídos</p>
+                    </div>
+                </div>
+
+                <!-- TERCEIRO RESULTADO -->
+                <div class="resultado-item">
+                    <div class="resultado-icone">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" aria-hidden="true">
+                            <path
+                                d="M4 2.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zm3 0a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zm3.5-.5a.5.5 0 0 0-.5.5v1a.5.5 0 0 0 .5.5h1a.5.5 0 0 0 .5-.5v-1a.5.5 0 0 0-.5-.5zM4 5.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zM7.5 5a.5.5 0 0 0-.5.5v1a.5.5 0 0 0 .5.5h1a.5.5 0 0 0 .5-.5v-1a.5.5 0 0 0-.5-.5zm2.5.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zM4.5 8a.5.5 0 0 0-.5.5v1a.5.5 0 0 0 .5.5h1a.5.5 0 0 0 .5-.5v-1a.5.5 0 0 0-.5-.5zm2.5.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zm3.5-.5a.5.5 0 0 0-.5.5v1a.5.5 0 0 0 .5.5h1a.5.5 0 0 0 .5-.5v-1a.5.5 0 0 0-.5-.5z" />
+                            <path
+                                d="M2 1a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1zm11 0H3v14h3v-2.5a.5.5 0 0 1 .5-.5h3a.5.5 0 0 1 .5.5V15h3z" />
+                        </svg>
+                    </div>
+
+                    <div class="resultado-info">
+
+                        <div class="resultado-numero">
+                            20<span>+</span>
+                        </div>
+
+                        <p>Clientes no Brasil</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ------- CASES DE SUCESSO ------- -->
+    <section class="cases-sucesso" id="cases">
+        <div class="cases-conteudo container-grid">
+            <!-- ------- DIVISÓRIA ------- -->
+            <div class="cases-divisoria">
+                <span>Cases de Sucesso</span>
+            </div>
+
+            <h2>
+                Empresas que já<br>
+                <span>confiaram na Loop</span>
+            </h2>
+
+            <p class="cases-descricao">
+                Conheça alguns projetos que
+                <strong>transformaram desafios<br>
+                    em resultados.</strong>
+            </p>
+
+            <!-- ------- CARDS ------- -->
+            <div class="cases-cards">
+
+                <!-- TECHNOVA -->
+                <article class="case-card technova">
+                    <img class="case-imagem" src="./Img/TechNova.png" alt="Projeto TechNova" loading="lazy">
+                    <div class="case-informacoes">
+                        <h3>TechNova</h3>
+                        <p>Desenvolvimento de Website</p>
+                        <a href="./technova.html" class="case-botao">
+                            Ver projeto
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+                                aria-hidden="true">
+                                <path d="M3 12h17" />
+                                <path d="M14 6l6 6-6 6" />
+                            </svg>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- MARKETFLOW -->
+                <article class="case-card marketflow">
+                    <img class="case-imagem" src="./Img/MarketFlow.png" alt="Projeto MarketFlow" loading="lazy">
+                    <div class="case-informacoes">
+
+                        <h3>MarketFlow</h3>
+                        <p>Marketing Digital</p>
+                        <a href="./marketflow.html" class="case-botao">
+                            Ver projeto
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+                                aria-hidden="true">
+
+                                <path d="M3 12h17" />
+                                <path d="M14 6l6 6-6 6" />
+                            </svg>
+                        </a>
+
+                    </div>
+                </article>
+
+                <!-- PROMOMAX -->
+                <article class="case-card promomax">
+                    <img class="case-imagem" src="./Img/PromoMax.png" alt="Projeto PromoMax" loading="lazy">
+
+                    <div class="case-informacoes">
+                        <h3>PromoMax</h3>
+                        <p>Campanhas Promocionais</p>
+                        <a href="./promomax.html" class="case-botao">
+                            Ver projeto
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+                                aria-hidden="true">
+
+                                <path d="M3 12h17" />
+                                <path d="M14 6l6 6-6 6" />
+                            </svg>
+                        </a>
+                    </div>
+
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ------- NOSSAS SOLUÇÕES ------- -->
+    <section class="solucoes" id="servicos">
+        <div class="solucoes-conteudo container-grid">
+
+            <div class="titulo-secao">
+                <span>Nossas Soluções</span>
+            </div>
+
+            <h2>
+                Soluções que funcionam<br>
+                <span>juntas ou separadas</span>
+            </h2>
+
+            <p class="solucoes-descricao">
+                Cada hub pode ser contratado de forma
+                <strong>independente</strong><br>
+                ou <strong>integrado</strong> à sua operação.
+            </p>
+
+            <!-- ------- CARROSSEL ------- -->
+            <div class="carrossel-solucoes">
+                <div class="carrossel-imagens">
+                    <div class="carrossel-slide ativo">
+                        <img class="imagem-escura" src="./Img/C1Black.png"
+                            alt="Loop Hub 01 - Promoções e Sorteios de Capitalização">
+                        <img class="imagem-clara" src="./Img/C1White.png"
+                            alt="Loop Hub 01 - Promoções e Sorteios de Capitalização">
+                    </div>
+
+                    <div class="carrossel-slide">
+                        <img class="imagem-escura" src="./Img/C2Black.png"
+                            alt="Loop Hub 02 - Criação e Gestão de Sistemas">
+                        <img class="imagem-clara" src="./Img/C2White.png"
+                            alt="Loop Hub 02 - Criação e Gestão de Sistemas">
+                    </div>
+
+                    <div class="carrossel-slide">
+                        <img class="imagem-escura" src="./Img/C3Black.png" alt="Loop Hub 03">
+                        <img class="imagem-clara" src="./Img/C3White.png" alt="Loop Hub 03">
+                    </div>
+                </div>
+
+                <!-- ------- NAVEGAÇÃO ------- -->
+                <div class="carrossel-navegacao">
+                    <span class="carrossel-indicador ativo"></span>
+
+                    <span class="carrossel-indicador"></span>
+
+                    <span class="carrossel-indicador"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ------- SERVIÇOS COMPLEMENTARES ------- -->
+    <section class="servicos-complementares" id="servicos-complementares">
+        <div class="complementares-conteudo container-grid">
+            <div class="complementares-divisoria">
+                <span>Serviços Complementares</span>
+            </div>
+
+            <h2>
+                Outras soluções para<br>
+                <span>impulsionar sua marca</span>
+            </h2>
+
+            <p class="complementares-descricao">
+                Cada projeto é construído com <strong>estratégia, criatividade</strong> e <strong>colaboração.</strong>
+                Conectamos todas
+                as etapas para
+                transformar <strong>objetivos em soluções</strong> e <strong>resultados.</strong>
+            </p>
+            <div class="complementares-cards">
+
+                <!-- ------- WEB DESIGN ------- -->
+                <article class="servico-card">
+                    <div class="servico-icone">
+                        <img src="./Svg/WebDesign.svg" alt="Ícone Web Design">
+                    </div>
+
+                    <h3>Web Design</h3>
+
+                    <p>
+                        Criação do visual, layout e experiência
+                        de um site, tornando-o bonito, funcional
+                        e fácil de navegar.
+                    </p>
+
+                    <div class="servico-link">
+                        Learn more
+                        <img src="./Svg/Seta.svg" alt="Seta">
+                    </div>
+                </article>
+
+                <!-- ------- BRANDING ------- -->
+                <article class="servico-card">
+                    <div class="servico-icone">
+                        <img src="./Svg/Branding.svg" alt="Ícone Branding">
+                    </div>
+
+                    <h3>Branding</h3>
+
+                    <p>
+                        Construção estratégica da marca para
+                        gerar identidade, conexão e valor.
+                    </p>
+                    <div class="servico-link">
+                        Learn more
+                        <img src="./Svg/Seta.svg" alt="Seta">
+                    </div>
+                </article>
+
+                <!-- ------- IDENTIDADE VISUAL ------- -->
+                <article class="servico-card">
+                    <div class="servico-icone">
+                        <img src="./Svg/IdentidadeVisual.svg" alt="Ícone Identidade Visual">
+                    </div>
+
+                    <h3>Identidade Visual</h3>
+
+                    <p>
+                        Criação de elementos visuais que
+                        representam e fortalecem a identidade
+                        da marca.
+                    </p>
+                    <div class="servico-link">
+                        Learn more
+                        <img src="./Svg/Seta.svg" alt="Seta">
+                    </div>
+
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ------- CARROSSEL FAIXA INFINITA ------- -->
+    <section class="servicos-carrossel">
+        <div class="servicos-carrossel-conteudo">
+
+            <!-- PRIMEIRO GRUPO -->
+            <div class="servicos-carrossel-grupo">
+                <span>Campanhas Promocionais</span>
+                <img src="Svg/FaviconBranco.svg" alt="">
+
+                <span>Marketing Digital</span>
+                <img src="./Svg/FaviconBranco.svg" alt="">
+
+                <span>Criação de Sistemas</span>
+                <img src="./Svg/FaviconBranco.svg" alt="">
+
+                <span>Web Design</span>
+                <img src="./Svg/FaviconBranco.svg" alt="">
+
+                <span>Branding</span>
+                <img src="./Svg/FaviconBranco.svg" alt="">
+
+                <span>Identidade Visual</span>
+                <img src="./Svg/FaviconBranco.svg" alt="">
+            </div>
+
+            <!-- REPETIÇÃO PARA O LOOP INFINITO -->
+            <div class="servicos-carrossel-grupo" aria-hidden="true">
+                <span>Campanhas Promocionais</span>
+                <img src="./Svg/FaviconBranco.svg" alt="">
+
+                <span>Marketing Digital</span>
+                <img src="./Svg/FaviconBranco.svg" alt="">
+
+                <span>Criação de Sistemas</span>
+                <img src="./Svg/FaviconBranco.svg" alt="">
+
+                <span>Web Design</span>
+                <img src="./Svg/FaviconBranco.svg" alt="">
+
+                <span>Branding</span>
+                <img src="./Svg/FaviconBranco.svg" alt="">
+
+                <span>Identidade Visual</span>
+                <img src="./Svg/FaviconBranco.svg" alt="">
+            </div>
+        </div>
+    </section>
+
+    <!-- ------- NOSSO PROCESSO ------- -->
+    <section class="nosso-processo" id="nosso-processo">
+        <div class="processo-conteudo container-grid">
+            <div class="titulo-secao">
+                <span>Nosso Processo</span>
+            </div>
+
+            <h2>
+                O loop que transforma<br>
+                <span>ideias em resultados</span>
+            </h2>
+
+            <p class="processo-descricao">
+                Cada projeto é construído com <strong>
+                    estratégia, criatividade</strong> e <strong>colaboração.</strong>
+                Conectamos todas as etapas para transformar
+                <strong>objetivos em soluções</strong>
+                e <strong>resultados.</strong>
+            </p>
+
+            <div class="processo-cards">
+                <!-- ------- STEP 01 ------- -->
+                <article class="processo-card">
+                    <div class="processo-card-topo">
+                        <span>STEP 01</span>
+                        <img src="./Svg/Planejamento.svg" alt="">
+                    </div>
+
+                    <h3>Planejamento</h3>
+
+                    <p>
+                        Entendemos seu negócio e definimos
+                        objetivos para criar soluções estratégicas.
+                    </p>
+
+                    <div class="processo-barra" aria-hidden="true"></div>
+                </article>
+
+                <!-- ------- STEP 02 ------- -->
+                <article class="processo-card">
+                    <div class="processo-card-topo">
+                        <span>STEP 02</span>
+                        <img src="./Svg/Estrategia.svg" alt="">
+                    </div>
+
+                    <h3>Estratégia + Criação</h3>
+
+                    <p>
+                        Planejamos ações e criamos experiências
+                        que conectam tecnologia e criatividade.
+                    </p>
+
+                    <div class="processo-barra" aria-hidden="true"></div>
+                </article>
+
+                <!-- ------- STEP 03 ------- -->
+                <article class="processo-card">
+                    <div class="processo-card-topo">
+                        <span>STEP 03</span>
+                        <img src="./Svg/Execucao.svg" alt="">
+                    </div>
+
+                    <h3>Execução + Entrega</h3>
+
+                    <p>
+                        Transformamos estratégias em soluções
+                        e resultados para impulsionar sua marca.
+                    </p>
+
+                    <div class="processo-barra" aria-hidden="true"></div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ------- EXPERIÊNCIA INTERATIVA ------- -->
+    <section class="experiencia-interativa" id="jogo">
+        <div class="experiencia-conteudo container-grid">
+            <div class="titulo-secao">
+                <span>Experiência Interativa</span>
+            </div>
+            <h2>
+                Uma jornada interativa<br>
+                <span>pelo universo da Loop</span>
+            </h2>
+            <p class="experiencia-descricao">
+                Explore nosso universo de um jeito diferente.
+                <strong>Supere desafios e aprenda mais sobre a Loop</strong>
+                através de uma experiência que une
+                <strong>diversão e conhecimento.</strong>
+            </p>
+
+            <div class="experiencia-jogo">
+                <img src="./Img/Jogo.png" alt="Cenário do jogo interativo da Loop" class="experiencia-imagem">
+                <a href="./jogo.html" class="experiencia-botao">
+                    Jogar Agora
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+
+                        <path d="M3 12h17" />
+                        <path d="M14 6l6 6-6 6" />
+
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ------- PARCEIROS E CLIENTES ------- -->
+    <section class="parceiros" id="parceiros">
+        <div class="parceiros-conteudo container-grid">
+            <div class="titulo-secao">
+                <span>Parceiros e Clientes</span>
+            </div>
+
+            <h2>
+                Conectando marcas,<br>
+                <span>criando possibilidades</span>
+            </h2>
+
+            <p class="parceiros-descricao">
+                Cada parceria representa uma oportunidade de unir
+                <strong>tecnologia, comunicação</strong> e <strong>estratégia</strong>
+                para criar soluções que
+                <strong>aproximam marcas de seus públicos</strong>
+                e geram <strong>novas possibilidades.</strong>
+            </p>
+
+            <!-- ------- CARROSSEL ------- -->
+            <div class="parceiros-carrossel">
+                <!-- SETA ESQUERDA -->
+                <button class="parceiros-seta seta-esquerda" id="parceirosAnterior" type="button"
+                    aria-label="Parceiro anterior">
+                    <img src="./Svg/SetaParceiros.svg" alt="">
+                </button>
+
+                <!-- JANELA DO CARROSSEL -->
+                <div class="parceiros-janela">
+                    <div class="parceiros-imagens" id="parceirosImagens">
+                        <img src="./Img/Parceiro01.png" alt="Correios">
+                        <img src="./Img/Parceiro02.png" alt="Hiper Cap Litoral">
+                        <img src="./Img/Parceiro03.png" alt="Apcap Sorte">
+                        <img src="./Img/Parceiro04.png" alt="Hiper Cap Brasil">
+                        <img src="./Img/Parceiro05.png" alt="Lotericas Caixas">
+                        <img src="./Img/Parceiro06.png" alt="Idea Maker">
+                        <img src="./Img/Parceiro07.png" alt="Hospital de Amor">
+                    </div>
+                </div>
+
+                <!-- SETA DIREITA -->
+                <button class="parceiros-seta seta-direita" id="parceirosProximo" type="button"
+                    aria-label="Próximo parceiro">
+
+                    <img src="./Svg/SetaParceiros.svg" alt="Seta">
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ------- FEEDBACK DE CLIENTES ------- -->
+    <section class="feedback" id="feedback">
+        <div class="feedback-conteudo container-grid">
+
+            <div class="titulo-secao">
+                <span>Feedback de Clientes</span>
+            </div>
+
+            <h2>
+                Feedbacks que falam<br>
+                <span>sobre nossos resultados</span>
+            </h2>
+
+            <div class="feedback-cards">
+
+                <!-- ------- FEEDBACK 01 ------- -->
+                <article class="feedback-card">
+                    <div class="feedback-topo">
+                        <div class="feedback-pessoa">
+                            <img src="./Img/Lucas.png" alt="Lucas Almeida">
+
+                            <div class="feedback-info">
+                                <h3>Lucas Almeida</h3>
+                                <span>CEO, HiperCap Brasil</span>
+
+                                <div class="feedback-estrelas">
+                                    <img src="./Svg/5estrelas.svg" alt="5 estrelas">
+                                    <span>5.0</span>
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class="feedback-aspas">
+                            <img src="./Svg/Aspas.svg" alt="Aspas">
+                        </div>
+                    </div>
+                    <p>
+                        A Loop tem sido uma parceira importante nas nossas
+                        campanhas e soluções digitais. Com criatividade e
+                        tecnologia, a equipe ajuda a aproximar nossa marca
+                        do público e fortalecer nossas ações promocionais.
+                    </p>
+                </article>
+
+                <!-- ------- FEEDBACK 02 ------- -->
+                <article class="feedback-card">
+                    <div class="feedback-topo">
+                        <div class="feedback-pessoa">
+                            <img src="./Img/Juliana.png" alt="Juliana Dias">
+
+                            <div class="feedback-info">
+                                <h3>Juliana Dias</h3>
+                                <span>CEO, Correios</span>
+
+                                <div class="feedback-estrelas">
+                                    <img src="./Svg/5estrelas.svg" alt="5 estrelas">
+                                    <span>5.0</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="feedback-aspas">
+                            <img src="./Svg/Aspas.svg" alt="Aspas">
+                        </div>
+
+                    </div>
+                    <p>
+                        A Loop Digital contribuiu para nossa campanha de
+                        Outubro Rosa, criando materiais para diferentes
+                        canais. O trabalho ajudou a transmitir uma mensagem
+                        importante de forma clara, criativa e alinhada ao
+                        propósito da ação.
+                    </p>
+                </article>
+
+                <!-- ------- FEEDBACK 03 ------- -->
+                <article class="feedback-card">
+                    <div class="feedback-topo">
+                        <div class="feedback-pessoa">
+                            <img src="./Img/Penelope.png" alt="Penelope Martins">
+
+                            <div class="feedback-info">
+                                <h3>Penelope Martins</h3>
+                                <span>CEO, Mimo Pet</span>
+
+                                <div class="feedback-estrelas">
+                                    <img src="./Svg/5estrelas.svg" alt="5 estrelas">
+                                    <span>5.0</span>
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class="feedback-aspas">
+                            <img src="./Svg/Aspas.svg" alt="Aspas">
+                        </div>
+                    </div>
+                    <p>
+                        Nosso projeto de branding ficou incrível! A equipe
+                        conseguiu traduzir a essência da nossa empresa em
+                        uma identidade forte, moderna e estratégica.
+                        O resultado superou todas as nossas expectativas.
+                    </p>
+                </article>
+
+                <!-- ------- FEEDBACK 04 ------- -->
+                <article class="feedback-card">
+                    <div class="feedback-topo">
+                        <div class="feedback-pessoa">
+                            <img src="./Img/Fabricio.png" alt="Fabricio Gomes">
+
+                            <div class="feedback-info">
+                                <h3>Fabricio Gomes</h3>
+                                <span>CEO, Hospital de Amor</span>
+
+                                <div class="feedback-estrelas">
+                                    <img src="./Svg/5estrelas.svg" alt="5 estrelas">
+                                    <span>5.0</span>
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class="feedback-aspas">
+                            <img src="./Svg/Aspas.svg" alt="Aspas">
+                        </div>
+                    </div>
+
+                    <p>
+                        Os materiais criados pela Loop para a campanha de
+                        Outubro Rosa ajudaram a divulgar a iniciativa,
+                        ampliar seu alcance e reforçar a importância da
+                        conscientização.
+                    </p>
+                </article>
+
+                <!-- ------- FEEDBACK 05 ------- -->
+                <article class="feedback-card">
+                    <div class="feedback-topo">
+                        <div class="feedback-pessoa">
+                            <img src="./Img/Ricardo.png" alt="Ricardo Rocha">
+
+                            <div class="feedback-info">
+                                <h3>Ricardo Rocha</h3>
+                                <span>CEO, MegaBurguer</span>
+
+                                <div class="feedback-estrelas">
+                                    <img src="./Svg/5estrelas.svg" alt="5 estrelas">
+                                    <span>5.0</span>
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class="feedback-aspas">
+                            <img src="./Svg/Aspas.svg" alt="">
+                        </div>
+                    </div>
+
+                    <p>
+                        A identidade visual ficou incrível! A equipe trouxe
+                        personalidade e autenticidade para a nossa marca,
+                        deixando nossa comunicação muito mais atrativa e
+                        profissional. O resultado fortaleceu nossa imagem
+                        e superou nossas expectativas.
+                    </p>
+                </article>
+
+                <!-- ------- FEEDBACK 06 ------- -->
+                <article class="feedback-card">
+                    <div class="feedback-topo">
+                        <div class="feedback-pessoa">
+                            <img src="./Img/Camila.png" alt="Camila Ferreira">
+
+                            <div class="feedback-info">
+                                <h3>Camila Ferreira</h3>
+                                <span>CEO, OdontoVita</span>
+
+                                <div class="feedback-estrelas">
+                                    <img src="./Svg/5estrelas.svg" alt="5 estrelas">
+                                    <span>5.0</span>
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class="feedback-aspas">
+                            <img src="./Svg/Aspas.svg" alt="Aspas">
+                        </div>
+                    </div>
+
+                    <p>
+                        O trabalho de social media ficou excelente! A equipe
+                        criou conteúdos profissionais, criativos e alinhados
+                        com a nossa área, deixando nosso perfil muito mais
+                        atrativo e fortalecendo a presença da nossa clínica
+                        nas redes sociais.
+                    </p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ------- DÚVIDAS FREQUENTES ------- -->
+    <section class="faq" id="faq">
+        <div class="faq-conteudo container-grid">
+            <div class="titulo-secao">
+                <span>Dúvidas Frequentes</span>
+            </div>
+            <div class="faq-lista">
+
+                <!-- ------- PERGUNTA 01 ------- -->
+                <article class="faq-card">
+                    <button class="faq-pergunta" type="button" aria-expanded="false" aria-controls="faq-resposta-01">
+                        <span>
+                            A Loop atende empresas de diferentes segmentos?
+                        </span>
+                        <span class="faq-icone" aria-hidden="true"></span>
+                    </button>
+
+                    <div class="faq-resposta" id="faq-resposta-01" aria-hidden="true">
+                        <div class="faq-resposta-conteudo">
+                            <p>
+                                Sim! Desenvolvemos soluções para diferentes
+                                segmentos, adaptando nossas estratégias e
+                                tecnologias aos desafios e objetivos de
+                                cada parceiro.
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- ------- PERGUNTA 02 ------- -->
+                <article class="faq-card">
+                    <button class="faq-pergunta" type="button" aria-expanded="false" aria-controls="faq-resposta-02">
+                        <span>
+                            A Loop desenvolve plataformas e sistemas personalizados?
+                        </span>
+                        <span class="faq-icone" aria-hidden="true"></span>
+                    </button>
+
+                    <div class="faq-resposta" id="faq-resposta-02" aria-hidden="true">
+                        <div class="faq-resposta-conteudo">
+                            <p>
+                                Sim! Desenvolvemos plataformas e sistemas
+                                personalizados de acordo com as necessidades
+                                e os objetivos de cada empresa, unindo
+                                tecnologia, inovação e funcionalidade.
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- ------- PERGUNTA 03 ------- -->
+                <article class="faq-card">
+                    <button class="faq-pergunta" type="button" aria-expanded="false" aria-controls="faq-resposta-03">
+                        <span>
+                            Como podem ajudar minha empresa a ganhar visibilidade?
+                        </span>
+                        <span class="faq-icone" aria-hidden="true"></span>
+                    </button>
+                    <div class="faq-resposta" id="faq-resposta-03" aria-hidden="true">
+                        <div class="faq-resposta-conteudo">
+                            <p>
+                                Unimos marketing digital, campanhas
+                                promocionais e estratégias de comunicação
+                                para fortalecer sua marca, alcançar novos
+                                públicos e ampliar sua presença no mercado.
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- ------- PERGUNTA 04 ------- -->
+                <article class="faq-card">
+                    <button class="faq-pergunta" type="button" aria-expanded="false" aria-controls="faq-resposta-04">
+                        <span>
+                            Como posso contratar os serviços?
+                        </span>
+                        <span class="faq-icone" aria-hidden="true"></span>
+                    </button>
+
+                    <div class="faq-resposta" id="faq-resposta-04" aria-hidden="true">
+
+                        <div class="faq-resposta-conteudo">
+                            <p>
+                                Entre em contato com nossa equipe através
+                                da seção de contato do nosso site.
+                                Vamos entender suas necessidades e
+                                encontrar a solução ideal para sua empresa.
+                            </p>
+                        </div>
+
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ------- CHAMADA FINAL ------- -->
+    <section class="chamada-final" id="contato">
+        <div class="chamada-final-conteudo container-grid">
+            <div class="chamada-final-texto">
+                <h2>
+                    Vamos transformar sua<br>
+                    <span>ideia em realidade?</span>
+                </h2>
+                <p>
+                    Vamos conversar sobre seu projeto e criar algo incrível juntos.
+                </p>
+            </div>
+            <a href="./formulario.html" class="btn-especialista chamada-final-botao">
+                Iniciar uma conversa
+            </a>
+        </div>
+    </section>
+
+    <!-- ------- FOOTER ------- -->
+    <footer class="footer-loop">
+        <div class="roda-pe container-grid">
+            <div class="logo-footer">
+                <img src="./Svg/LogoBlack.svg" alt="Agência Loop">
+                <p class="slogan-footer">
+                    Movimentando ideias em ciclos constantes
+                </p>
+            </div>
+
+            <nav class="navegacao-footer">
+                <p class="titulo-footer">Navegação</p>
+                <ul>
+                    <li><a href="#">Início</a></li>
+                    <li><a href="#servicos">Soluções</a></li>
+                    <li><a href="#parceiros">Parceiros</a></li>
+                    <li><a href="#feedback">Feedback</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+
+            <!-- ------- CONTATO ------- -->
+            <div class="contato-footer">
+                <p class="titulo-footer">Contato</p>
+                <!-- LOCALIZAÇÃO -->
+                <div class="item-contato">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+                        <circle cx="128" cy="104" r="32" fill="none" stroke="currentColor" stroke-width="16" />
+                        <path d="M208,104c0,72-80,128-80,128S48,176,48,104a80,80,0,0,1,160,0Z" fill="none"
+                            stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16" />
+                    </svg>
+                    <p>São Caetano do Sul - SP</p>
+                </div>
+
+                <!-- E-MAIL -->
+                <div class="item-contato">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+                        <rect x="32" y="56" width="192" height="144" rx="8" fill="none" stroke="currentColor"
+                            stroke-width="16" />
+                        <polyline points="32 56 128 144 224 56" fill="none" stroke="currentColor" stroke-linecap="round"
+                            stroke-linejoin="round" stroke-width="16" />
+                    </svg>
+                    <p>agencialoop@gmail.com</p>
+                </div>
+
+                <!-- TELEFONE -->
+                <div class="item-contato">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+                        <path
+                            d="M164.39,145.34a8,8,0,0,1,7.59-.69l47.16,21.13a8,8,0,0,1,4.8,8.3A48.33,48.33,0,0,1,176,216,136,136,0,0,1,40,80,48.33,48.33,0,0,1,81.92,32.06a8,8,0,0,1,8.3,4.8l21.13,47.2a8,8,0,0,1-.66,7.53L89.32,117a7.93,7.93,0,0,0-.54,7.81c8.27,16.93,25.77,34.22,42.75,42.41a7.92,7.92,0,0,0,7.83-.59Z"
+                            fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                            stroke-width="16" />
+                    </svg>
+                    <p>+55 (11)99999+9999</p>
+                </div>
+
+                <!-- ------- REDES SOCIAIS ------- -->
+                <div class="social-footer">
+                    <!-- INSTAGRAM -->
+                    <a href="https://www.instagram.com/agencialoopofc?cnvx=MWxoenNjcnBuZTBqMQ==" class="rede-social"
+                        target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                            <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor"
+                                stroke-width="2" />
+                            <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2" />
+                            <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" />
+                        </svg>
+                    </a>
+
+                    <!-- TIKTOK -->
+                    <a href="https://www.tiktok.com/@agencia.loop?_r=1&_t=ZS-9C2ceKWDpTe">
+                        <span class="rede-social" aria-label="TikTok">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor">
+                                <path
+                                    d="M9 0h1.98c.144.715.54 1.617 1.235 2.512C12.895 3.389 13.797 4 15 4v2c-1.753 0-3.07-.814-4-1.829V11a5 5 0 1 1-5-5v2a3 3 0 1 0 3 3z" />
+                            </svg>
+                        </span>
+                    </a>
+
+                    <!-- LINKEDIN -->
+                    <span class="rede-social" aria-label="LinkedIn">
+                        <a href="https://www.linkedin.com/in/ag%C3%AAncia-loop-3545b2452/" class="rede-social"
+                            target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                <circle cx="4" cy="4" r="2.3" />
+                                <rect x="2" y="8" width="4" height="14" />
+                                <path
+                                    d="M9 8h4v2c1-1.5 2.5-2.5 4.5-2.5C21 7.5 22 10 22 14v8h-4v-8c0-2-1-3-2.5-3S13 12 13 14v8H9z" />
+                            </svg>
+                        </a>
+                    </span>
+
+                </div>
+            </div>
+        </div>
+        <p class="copy">
+            © 2026 Agência Loop - Todos os direitos reservados.
+        </p>
+    </footer>
+</body>
+
+</html>
