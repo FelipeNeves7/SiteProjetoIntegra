@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário | Agência Loop</title>
+    <link rel="shortcut icon" href="./Svg/Favicon.svg" type="image/x-icon">
+    <link rel="stylesheet" href="formulario.css">
+
+    <script src="formulario.js" defer></script>
+</head>
+
+<body>
+    <main>
+
+        <!-- ------- FORMULÁRIO ------- -->
+        <section class="formulario">
+            <div class="formulario-conteudo container-grid">
+
+                <!-- ------- APRESENTAÇÃO ------- -->
+                <div class="formulario-apresentacao">
+                    <div class="titulo-secao">
+                        <span>Formulário</span>
+                    </div>
+                    <h1>
+                        Tem um desafio?<br>
+                        <span>Vamos conectar as ideias</span>
+                    </h1>
+                    <p>
+                        Conte um pouco <strong>sobre sua empresa</strong>
+                        e o que <strong>você quer alcançar,</strong>
+                        essa é a primeira etapa para encontrarmos
+                        uma <strong>solução alinhada ao seu objetivo.</strong>
+                    </p>
+                </div>
+
+                <!-- ------- CARD DO FORMULÁRIO ------- -->
+                <form class="formulario-card" id="formularioContato">
+
+                    <div class="formulario-campo">
+                        <label for="nome">Nome</label>
+                        <input type="text" id="nome" name="nome" placeholder="Como podemos chamar você?"
+                            autocomplete="name" required>
+                    </div>
+
+                    <!-- ------- EMAIL E EMPRESA ------- -->
+                    <div class="formulario-linha">
+                        <div class="formulario-campo">
+                            <label for="email">Email</label>
+
+                            <input type="email" id="email" name="email" placeholder="Digite seu email..."
+                                autocomplete="email" required>
+                        </div>
+
+                        <div class="formulario-campo">
+                            <label for="empresa">Empresa</label>
+
+                            <input type="text" id="empresa" name="empresa" placeholder="Nome da sua empresa"
+                                autocomplete="organization" required>
+                        </div>
+                    </div>
+
+                    <!-- ------- SELETOR DE SERVIÇOS ------- -->
+                    <div class="formulario-campo">
+                        <label id="tituloServico" for="seletorServico">
+                            O que você procura?
+                        </label>
+                        <div class="formulario-seletor" id="formularioSeletor">
+                            <button type="button" class="seletor-botao" id="seletorServico" aria-expanded="false"
+                                aria-controls="listaServicos" aria-labelledby="tituloServico textoServico">
+                                <span id="textoServico">
+                                    Selecione uma opção
+                                </span>
+
+                                <svg class="seletor-seta" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" aria-hidden="true">
+
+                                    <path d="M5 9l7 7 7-7" />
+                                </svg>
+                            </button>
+
+                            <!-- ------- LISTA DE OPÇÕES ------- -->
+                            <div class="seletor-opcoes" id="listaServicos" inert>
+                                <button type="button" data-valor="Campanhas Promocionais">
+                                    Campanhas Promocionais
+                                </button>
+
+                                <button type="button" data-valor="Marketing Digital">
+                                    Marketing Digital
+                                </button>
+
+                                <button type="button" data-valor="Web Design">
+                                    Web Design
+                                </button>
+
+                                <button type="button" data-valor="Identidade Visual">
+                                    Identidade Visual
+                                </button>
+
+                                <button type="button" data-valor="Fortalecimento de Marca">
+                                    Fortalecimento de Marca
+                                </button>
+
+                            </div>
+                            <input type="hidden" name="servico" id="servico">
+                        </div>
+                        <span class="formulario-erro" id="erroServico" role="alert"></span>
+                    </div>
+
+                    <!-- ------- DESAFIO ------- -->
+                    <div class="formulario-campo">
+                        <label for="desafio">
+                            Conte um pouco sobre seu desafio
+                        </label>
+
+                        <textarea id="desafio" name="desafio" placeholder="Qual objetivo sua empresa quer alcançar?"
+                            required></textarea>
+                    </div>
+
+                    <!-- ------- BOTÃO DE ENVIO ------- -->
+                    <button type="submit" class="formulario-enviar">
+                        <span>Enviar mensagem de contato</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+
+                            <path d="M3 12h17" />
+                            <path d="M14 6l6 6-6 6" />
+
+                        </svg>
+                    </button>
+                    <p class="formulario-status" id="formularioStatus" role="status"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>

@@ -1,0 +1,439 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+/* ------- RESET CSS ------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ------- BLACK MODE ------- */
+:root {
+    --footer: #0B0B0B;
+    --roxo: #A020F0;
+    --fundo: #000000;
+    --texto: #FFFFFF;
+
+    --imagem-fundo: url("./Img/FundoLoopBlack.png");
+
+    --formulario-card: #121212;
+    --formulario-campo: #100E14;
+    --formulario-borda: #333333;
+    --formulario-placeholder: #B5B5B5;
+
+    --seletor-fundo: #201F23;
+    --seletor-hover: #333236;
+}
+
+/* ------- LIGHT MODE ------- */
+body.light-mode {
+    --fundo: #F8F3FD;
+    --texto: #000000;
+
+    --imagem-fundo: url("./Img/FundoLoopWhite.png");
+
+    --formulario-card: #F9F6FC;
+    --formulario-campo: #F5F1FA;
+    --formulario-borda: #BBBBBB;
+    --formulario-placeholder: #666666;
+
+    --seletor-fundo: #F0EDF3;
+    --seletor-hover: #DFDCE3;
+}
+
+.container-grid {
+    width: 78%;
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    overflow-x: hidden;
+
+    font-family: "Poppins", sans-serif;
+
+    background-color: var(--fundo);
+    background-image: var(--imagem-fundo);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center top;
+
+    color: var(--texto);
+
+    transition:
+        background-color 0.4s ease,
+        color 0.4s ease;
+}
+
+/* ------- FORMULÁRIO ------- */
+.formulario {
+    width: 100%;
+    min-height: 100vh;
+
+    padding: 100px 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.formulario-conteudo {
+    max-width: 900px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.formulario-apresentacao {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    text-align: center;
+
+    margin-bottom: 75px;
+}
+
+.formulario .titulo-secao {
+    width: 220px;
+    height: 65px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 2px dashed rgba(160, 32, 240, 0.4);
+    border-radius: 8px;
+
+    margin-bottom: 55px;
+}
+
+.formulario .titulo-secao span {
+    font-size: 23px;
+    font-weight: 400;
+
+    text-transform: uppercase;
+
+    color: var(--roxo);
+}
+
+.formulario-apresentacao h1 {
+    font-size: clamp(38px, 4vw, 60px);
+    font-weight: 500;
+
+    line-height: 1.3;
+
+    color: var(--texto);
+}
+
+.formulario-apresentacao h1 span {
+    color: var(--roxo);
+}
+
+.formulario-apresentacao p {
+    max-width: 700px;
+
+    margin-top: 35px;
+
+    font-size: 20px;
+    font-weight: 300;
+
+    line-height: 1.6;
+
+    color: var(--texto);
+}
+
+.formulario-apresentacao p strong {
+    font-weight: 600;
+}
+
+.formulario-card {
+    width: 100%;
+
+    padding: 60px;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 35px;
+
+    background-color: var(--formulario-card);
+
+    border: 2px solid var(--roxo);
+    border-radius: 6px;
+
+    transition: background-color 0.4s ease;
+}
+
+
+.formulario-campo {
+    width: 100%;
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 5px;
+}
+
+
+.formulario-campo label {
+    font-size: 28px;
+    font-weight: 400;
+
+    color: var(--texto);
+}
+
+.formulario-campo input,
+.formulario-campo textarea {
+    width: 100%;
+
+    padding: 18px 12px;
+
+    background-color: var(--formulario-campo);
+
+    border: 1px solid var(--formulario-borda);
+    border-radius: 4px;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 17px;
+    font-weight: 300;
+
+    color: var(--texto);
+
+    outline: none;
+
+    transition:
+        border-color 0.3s ease,
+        background-color 0.4s ease;
+}
+
+.formulario-campo input {
+    height: 65px;
+}
+
+.formulario-campo input::placeholder,
+.formulario-campo textarea::placeholder {
+    color: var(--formulario-placeholder);
+
+    opacity: 1;
+}
+
+.formulario-campo input:focus,
+.formulario-campo textarea:focus {
+    border-color: var(--roxo);
+}
+
+.formulario-linha {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 25px;
+}
+
+.formulario-campo textarea {
+    min-height: 200px;
+
+    resize: vertical;
+}
+
+.formulario-seletor {
+    position: relative;
+
+    width: 100%;
+}
+
+.seletor-botao {
+    width: 100%;
+    min-height: 65px;
+
+    padding: 15px 20px 15px 12px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 15px;
+
+    background-color: var(--formulario-campo);
+
+    border: 1px solid var(--formulario-borda);
+    border-radius: 4px;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 17px;
+    font-weight: 400;
+
+    color: var(--texto);
+
+    text-align: left;
+
+    cursor: pointer;
+
+    transition: background-color 0.4s ease;
+}
+
+.seletor-seta {
+    width: 28px;
+    height: 28px;
+
+    flex-shrink: 0;
+
+    transition: transform 0.35s ease-in-out;
+}
+
+.formulario-seletor.aberto .seletor-seta {
+    transform: rotate(180deg);
+}
+
+.seletor-opcoes {
+    position: absolute;
+
+    bottom: calc(100% + 6px);
+    left: 0;
+    right: 0;
+
+    z-index: 10;
+
+    background-color: var(--seletor-fundo);
+
+    border: none;
+    border-radius: 6px;
+
+    box-shadow: 0 -5px 25px rgba(0, 0, 0, 0.15);
+
+    overflow: hidden;
+
+    opacity: 0;
+    visibility: hidden;
+
+    transform: scaleY(0.85) translateY(6px);
+    transform-origin: bottom center;
+
+    transition:
+        transform 0.35s ease,
+        opacity 0.3s ease,
+        visibility 0.35s;
+}
+
+.formulario-seletor.aberto .seletor-opcoes {
+    opacity: 1;
+    visibility: visible;
+
+    transform: scaleY(1) translateY(0);
+}
+
+.seletor-opcoes button {
+    width: 100%;
+
+    display: block;
+
+    padding: 18px 20px;
+
+    background-color: transparent;
+
+    border: none;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+
+    color: var(--texto);
+
+    text-align: left;
+
+    cursor: pointer;
+
+    transition: background-color 0.2s ease;
+}
+
+.seletor-opcoes button:hover,
+.seletor-opcoes button:focus-visible {
+    background-color: var(--seletor-hover);
+}
+
+.seletor-opcoes button.selecionado {
+    background-color: var(--seletor-hover);
+}
+
+.formulario-enviar {
+    width: 100%;
+    min-height: 65px;
+
+    padding: 15px 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 25px;
+
+    background-color: var(--roxo);
+
+    border: 2px solid var(--roxo);
+    border-radius: 5px;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 22px;
+    font-weight: 400;
+
+    color: #FFFFFF;
+
+    cursor: pointer;
+
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease,
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.formulario-enviar svg {
+    width: 28px;
+    height: 28px;
+
+    flex-shrink: 0;
+
+    transition: transform 0.3s ease;
+}
+
+.formulario-enviar:hover {
+    transform: translateY(-3px);
+
+    box-shadow: 0 0 20px var(--roxo);
+}
+
+.formulario-enviar:hover svg {
+    transform: translateX(5px);
+}
+
+/* ------- ACESSIBILIDADE ------- */
+.seletor-botao:focus-visible,
+.formulario-enviar:focus-visible {
+    outline: 2px solid var(--roxo);
+    outline-offset: 4px;
+}
+
+.formulario-erro {
+    font-size: 13px;
+
+    color: #E05252;
+}
+
+.formulario-status {
+    font-size: 14px;
+
+    text-align: center;
+
+    color: var(--texto);
+}
+
+.formulario-erro:empty,
+.formulario-status:empty {
+    display: none;
+}
